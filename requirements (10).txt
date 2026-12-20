@@ -1,0 +1,14 @@
+# Lantern Keeper - requirements
+#
+# This is a Godot game written in GDScript, so there are NO Python packages
+# and nothing to pip install.
+#
+# To open and run the project you need:
+#   - Godot 4 (standard version, not the .NET/C# build)
+#       https://godotengine.org/download
+#
+# To export the web version you also need:
+#   - Godot 4 web export templates (Editor > Manage Export Templates)
+#
+# To publish the web version:
+#   - A free Netlify account (https://www.netlify.com)
