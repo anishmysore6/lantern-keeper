@@ -1,4 +1,4 @@
-# Lantern Keeper
+# Lantern Keeper 🏮
 
 **ENGR-126 Project 20d.** A 2.5D action game made in Godot 4 with GDScript.
 
